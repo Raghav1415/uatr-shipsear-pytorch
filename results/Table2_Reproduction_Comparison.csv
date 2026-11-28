@@ -1,0 +1,4 @@
+Feature,Paper Dataset A (%),Student Dataset A (%),Diff A (%),Paper Dataset B (%),Student Dataset B (%),Diff B (%)
+STFT,76.9,95.9,19.0,60.1,66.8,6.7
+FBank,93.8,94.5,0.7,88.2,81.8,-6.4
+MFCC,93.8,91.8,-2.0,85.5,66.5,-19.0

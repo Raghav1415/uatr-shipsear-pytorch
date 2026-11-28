@@ -1,0 +1,18 @@
+{
+  "model_name": "CNN",
+  "feature": "FBank",
+  "dataset": "Dataset_A",
+  "epochs": 100,
+  "batch_size": 24,
+  "learning_rate": 0.0001,
+  "best_epoch": 85,
+  "best_val_acc_pct": 89.31,
+  "final_test_acc_pct": 86.01,
+  "macro_precision": 0.8739,
+  "macro_recall": 0.864,
+  "macro_f1": 0.8689,
+  "weights_file": "best_CNN_FBank_Dataset_A_weights.npz",
+  "layer_weights_csv": "best_CNN_FBank_Dataset_A_layer_weights.csv",
+  "epoch_history_csv": "best_CNN_FBank_Dataset_A_epoch_history.csv",
+  "total_parameters": 1460869
+}

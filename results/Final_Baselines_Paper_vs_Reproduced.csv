@@ -1,0 +1,3 @@
+Model,Paper Dataset A (%),Reproduced Dataset A (%),Diff A (%),Macro-F1 (A),Paper Dataset B (%),Reproduced Dataset B (%),Diff B (%),Macro-F1 (B)
+CNN,84.0,86.0,2.0,0.8689,39.9,73.1,33.2,0.7357
+ResNet18,93.7,98.5,4.8,0.9878,88.1,84.7,-3.4,0.8561

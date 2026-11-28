@@ -1,0 +1,18 @@
+{
+  "model_name": "ResNet18",
+  "feature": "FBank",
+  "dataset": "Dataset_B",
+  "epochs": 100,
+  "batch_size": 24,
+  "learning_rate": 0.0001,
+  "best_epoch": 86,
+  "best_val_acc_pct": 87.86,
+  "final_test_acc_pct": 84.68,
+  "macro_precision": 0.8679,
+  "macro_recall": 0.8447,
+  "macro_f1": 0.8561,
+  "weights_file": "best_ResNet18_FBank_Dataset_B_weights.npz",
+  "layer_weights_csv": "best_ResNet18_FBank_Dataset_B_layer_weights.csv",
+  "epoch_history_csv": "best_ResNet18_FBank_Dataset_B_epoch_history.csv",
+  "total_parameters": 11182425
+}

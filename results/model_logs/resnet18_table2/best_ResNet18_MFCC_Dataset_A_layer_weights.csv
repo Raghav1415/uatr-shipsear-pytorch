@@ -1,0 +1,123 @@
+layer_name,shape,params,mean,std,min,max
+backbone.conv1.weight,"(64, 1, 7, 7)",3136,0.001401,0.082257,-0.148447,0.149116
+backbone.bn1.weight,"(64,)",64,0.985978,0.005091,0.974874,0.99575
+backbone.bn1.bias,"(64,)",64,0.001416,0.003921,-0.007083,0.014794
+backbone.bn1.running_mean,"(64,)",64,1.9e-05,0.000356,-0.000822,0.000894
+backbone.bn1.running_var,"(64,)",64,0.288892,0.07837,0.161805,0.541655
+backbone.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer1.0.conv1.weight,"(64, 64, 3, 3)",36864,0.000141,0.057625,-0.2277,0.235987
+backbone.layer1.0.bn1.weight,"(64,)",64,0.97681,0.005766,0.964688,0.992022
+backbone.layer1.0.bn1.bias,"(64,)",64,0.000156,0.005329,-0.010239,0.018692
+backbone.layer1.0.bn1.running_mean,"(64,)",64,0.116366,1.595057,-4.344426,3.663391
+backbone.layer1.0.bn1.running_var,"(64,)",64,1.232647,0.481478,0.638082,2.988453
+backbone.layer1.0.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer1.0.conv2.weight,"(64, 64, 3, 3)",36864,-0.001118,0.057042,-0.233174,0.252051
+backbone.layer1.0.bn2.weight,"(64,)",64,0.971539,0.004821,0.960391,0.983046
+backbone.layer1.0.bn2.bias,"(64,)",64,0.000312,0.003363,-0.008357,0.008169
+backbone.layer1.0.bn2.running_mean,"(64,)",64,-0.238107,0.495495,-1.611167,0.733982
+backbone.layer1.0.bn2.running_var,"(64,)",64,0.578602,0.103728,0.400076,0.821036
+backbone.layer1.0.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer1.1.conv1.weight,"(64, 64, 3, 3)",36864,0.00018,0.056437,-0.267079,0.21504
+backbone.layer1.1.bn1.weight,"(64,)",64,0.967963,0.006652,0.946472,0.987505
+backbone.layer1.1.bn1.bias,"(64,)",64,-0.000445,0.003986,-0.010795,0.00663
+backbone.layer1.1.bn1.running_mean,"(64,)",64,0.087098,1.714074,-4.297886,3.351238
+backbone.layer1.1.bn1.running_var,"(64,)",64,2.340892,0.526591,1.354417,4.248342
+backbone.layer1.1.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer1.1.conv2.weight,"(64, 64, 3, 3)",36864,-0.000194,0.056308,-0.220682,0.246381
+backbone.layer1.1.bn2.weight,"(64,)",64,0.963038,0.005022,0.951576,0.973946
+backbone.layer1.1.bn2.bias,"(64,)",64,-5.6e-05,0.003536,-0.008013,0.011323
+backbone.layer1.1.bn2.running_mean,"(64,)",64,-0.040929,0.468289,-1.684399,0.872907
+backbone.layer1.1.bn2.running_var,"(64,)",64,0.568704,0.100877,0.364686,0.937987
+backbone.layer1.1.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer2.0.conv1.weight,"(128, 64, 3, 3)",73728,0.000103,0.040105,-0.164488,0.17212
+backbone.layer2.0.bn1.weight,"(128,)",128,0.953265,0.007787,0.922072,0.971132
+backbone.layer2.0.bn1.bias,"(128,)",128,-0.000726,0.003803,-0.008944,0.008141
+backbone.layer2.0.bn1.running_mean,"(128,)",128,0.08058,1.162918,-2.705634,2.757488
+backbone.layer2.0.bn1.running_var,"(128,)",128,1.583808,0.321328,0.989024,3.35175
+backbone.layer2.0.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer2.0.conv2.weight,"(128, 128, 3, 3)",147456,-0.000126,0.038778,-0.180564,0.168405
+backbone.layer2.0.bn2.weight,"(128,)",128,0.950547,0.007608,0.927356,0.968935
+backbone.layer2.0.bn2.bias,"(128,)",128,-0.001251,0.003343,-0.009671,0.010506
+backbone.layer2.0.bn2.running_mean,"(128,)",128,-0.046772,0.487191,-1.296076,0.965498
+backbone.layer2.0.bn2.running_var,"(128,)",128,0.542493,0.090424,0.410872,0.875155
+backbone.layer2.0.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer2.0.downsample.0.weight,"(128, 64, 1, 1)",8192,-5.5e-05,0.119188,-0.459105,0.437072
+backbone.layer2.0.downsample.1.weight,"(128,)",128,0.951707,0.007148,0.934534,0.967891
+backbone.layer2.0.downsample.1.bias,"(128,)",128,-0.001251,0.003343,-0.009671,0.010506
+backbone.layer2.0.downsample.1.running_mean,"(128,)",128,0.004984,1.208053,-3.553811,3.665798
+backbone.layer2.0.downsample.1.running_var,"(128,)",128,1.427457,0.300879,0.850981,2.548116
+backbone.layer2.0.downsample.1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer2.1.conv1.weight,"(128, 128, 3, 3)",147456,-7.7e-05,0.038441,-0.154689,0.180673
+backbone.layer2.1.bn1.weight,"(128,)",128,0.939974,0.009562,0.914041,0.964642
+backbone.layer2.1.bn1.bias,"(128,)",128,-0.001583,0.003345,-0.008866,0.00942
+backbone.layer2.1.bn1.running_mean,"(128,)",128,-0.032599,0.649514,-1.825774,1.815126
+backbone.layer2.1.bn1.running_var,"(128,)",128,1.040257,0.123185,0.771864,1.38126
+backbone.layer2.1.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer2.1.conv2.weight,"(128, 128, 3, 3)",147456,-0.000147,0.037745,-0.168807,0.180277
+backbone.layer2.1.bn2.weight,"(128,)",128,0.927235,0.009614,0.902487,0.956707
+backbone.layer2.1.bn2.bias,"(128,)",128,-0.002072,0.003519,-0.010385,0.008713
+backbone.layer2.1.bn2.running_mean,"(128,)",128,-0.050239,0.410927,-1.051741,1.139065
+backbone.layer2.1.bn2.running_var,"(128,)",128,0.47532,0.051655,0.375168,0.729774
+backbone.layer2.1.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer3.0.conv1.weight,"(256, 128, 3, 3)",294912,2.1e-05,0.026365,-0.126327,0.130679
+backbone.layer3.0.bn1.weight,"(256,)",256,0.890251,0.017017,0.847395,0.935622
+backbone.layer3.0.bn1.bias,"(256,)",256,-0.001963,0.00316,-0.011717,0.010784
+backbone.layer3.0.bn1.running_mean,"(256,)",256,0.01281,0.529955,-1.187954,1.445758
+backbone.layer3.0.bn1.running_var,"(256,)",256,0.659485,0.106572,0.470252,1.178949
+backbone.layer3.0.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer3.0.conv2.weight,"(256, 256, 3, 3)",589824,-0.000129,0.023448,-0.111572,0.111823
+backbone.layer3.0.bn2.weight,"(256,)",256,0.873165,0.019094,0.823394,0.929675
+backbone.layer3.0.bn2.bias,"(256,)",256,-0.002849,0.003062,-0.01071,0.006215
+backbone.layer3.0.bn2.running_mean,"(256,)",256,-0.100581,0.339199,-1.1258,0.900206
+backbone.layer3.0.bn2.running_var,"(256,)",256,0.357309,0.064749,0.258169,0.714349
+backbone.layer3.0.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer3.0.downsample.0.weight,"(256, 128, 1, 1)",32768,-0.000243,0.076287,-0.334617,0.303008
+backbone.layer3.0.downsample.1.weight,"(256,)",256,0.877669,0.019934,0.82757,0.931312
+backbone.layer3.0.downsample.1.bias,"(256,)",256,-0.002849,0.003062,-0.01071,0.006215
+backbone.layer3.0.downsample.1.running_mean,"(256,)",256,-0.022158,0.696112,-1.673013,1.852979
+backbone.layer3.0.downsample.1.running_var,"(256,)",256,0.635384,0.092121,0.391089,0.918869
+backbone.layer3.0.downsample.1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer3.1.conv1.weight,"(256, 256, 3, 3)",589824,-6e-06,0.022058,-0.112296,0.106236
+backbone.layer3.1.bn1.weight,"(256,)",256,0.841953,0.023625,0.7866,0.919886
+backbone.layer3.1.bn1.bias,"(256,)",256,-0.00199,0.002964,-0.009443,0.008336
+backbone.layer3.1.bn1.running_mean,"(256,)",256,-0.028722,0.450835,-1.151317,1.383781
+backbone.layer3.1.bn1.running_var,"(256,)",256,0.595874,0.104936,0.405148,0.950164
+backbone.layer3.1.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer3.1.conv2.weight,"(256, 256, 3, 3)",589824,-5.7e-05,0.019829,-0.108807,0.108528
+backbone.layer3.1.bn2.weight,"(256,)",256,0.812752,0.019927,0.76727,0.874843
+backbone.layer3.1.bn2.bias,"(256,)",256,-0.001783,0.002759,-0.01034,0.006605
+backbone.layer3.1.bn2.running_mean,"(256,)",256,-0.032493,0.300743,-0.883036,0.563617
+backbone.layer3.1.bn2.running_var,"(256,)",256,0.288759,0.068736,0.166207,0.658709
+backbone.layer3.1.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer4.0.conv1.weight,"(512, 256, 3, 3)",1179648,4.3e-05,0.01181,-0.070224,0.073194
+backbone.layer4.0.bn1.weight,"(512,)",512,0.756325,0.02452,0.71316,0.847975
+backbone.layer4.0.bn1.bias,"(512,)",512,-0.000957,0.00223,-0.005779,0.009175
+backbone.layer4.0.bn1.running_mean,"(512,)",512,-0.00696,0.446832,-1.184243,1.01381
+backbone.layer4.0.bn1.running_var,"(512,)",512,0.338155,0.114396,0.115409,0.854843
+backbone.layer4.0.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer4.0.conv2.weight,"(512, 512, 3, 3)",2359296,-4.7e-05,0.00726,-0.055381,0.055392
+backbone.layer4.0.bn2.weight,"(512,)",512,0.786908,0.031969,0.713548,0.865477
+backbone.layer4.0.bn2.bias,"(512,)",512,-0.003927,0.002258,-0.010538,0.002526
+backbone.layer4.0.bn2.running_mean,"(512,)",512,-0.061638,0.268227,-0.727676,0.7331
+backbone.layer4.0.bn2.running_var,"(512,)",512,0.235471,0.1001,0.044368,0.614094
+backbone.layer4.0.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer4.0.downsample.0.weight,"(512, 256, 1, 1)",131072,0.000344,0.036075,-0.199513,0.210045
+backbone.layer4.0.downsample.1.weight,"(512,)",512,0.781598,0.029506,0.713515,0.870951
+backbone.layer4.0.downsample.1.bias,"(512,)",512,-0.003927,0.002258,-0.010538,0.002526
+backbone.layer4.0.downsample.1.running_mean,"(512,)",512,0.069888,0.441213,-1.709482,1.486437
+backbone.layer4.0.downsample.1.running_var,"(512,)",512,0.391818,0.146996,0.118447,1.054982
+backbone.layer4.0.downsample.1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer4.1.conv1.weight,"(512, 512, 3, 3)",2359296,-0.000212,0.006184,-0.051901,0.056395
+backbone.layer4.1.bn1.weight,"(512,)",512,0.734441,0.025101,0.694765,0.852837
+backbone.layer4.1.bn1.bias,"(512,)",512,-0.001869,0.002744,-0.009856,0.005225
+backbone.layer4.1.bn1.running_mean,"(512,)",512,-0.359839,0.504598,-1.407668,1.604539
+backbone.layer4.1.bn1.running_var,"(512,)",512,0.471719,0.228772,0.070386,1.325225
+backbone.layer4.1.bn1.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.layer4.1.conv2.weight,"(512, 512, 3, 3)",2359296,-0.000228,0.006155,-0.052429,0.052213
+backbone.layer4.1.bn2.weight,"(512,)",512,0.787663,0.035568,0.675913,0.876658
+backbone.layer4.1.bn2.bias,"(512,)",512,-0.003184,0.002424,-0.01067,0.002189
+backbone.layer4.1.bn2.running_mean,"(512,)",512,-0.253851,0.303641,-0.989977,0.943872
+backbone.layer4.1.bn2.running_var,"(512,)",512,0.149708,0.07543,0.012589,0.493428
+backbone.layer4.1.bn2.num_batches_tracked,(),1,6392.0,0.0,6392.0,6392.0
+backbone.fc.1.weight,"(5, 512)",2560,0.000289,0.02429,-0.047771,0.048044
+backbone.fc.1.bias,"(5,)",5,0.005188,0.030973,-0.035665,0.041039

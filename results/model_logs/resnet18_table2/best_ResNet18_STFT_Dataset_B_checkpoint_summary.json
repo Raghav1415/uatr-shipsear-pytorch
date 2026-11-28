@@ -1,0 +1,18 @@
+{
+  "model_name": "ResNet18",
+  "feature": "STFT",
+  "dataset": "Dataset_B",
+  "epochs": 100,
+  "batch_size": 24,
+  "learning_rate": 0.0001,
+  "best_epoch": 95,
+  "best_val_acc_pct": 81.21,
+  "final_test_acc_pct": 79.77,
+  "macro_precision": 0.8312,
+  "macro_recall": 0.7808,
+  "macro_f1": 0.8052,
+  "weights_file": "best_ResNet18_STFT_Dataset_B_weights.npz",
+  "layer_weights_csv": "best_ResNet18_STFT_Dataset_B_layer_weights.csv",
+  "epoch_history_csv": "best_ResNet18_STFT_Dataset_B_epoch_history.csv",
+  "total_parameters": 11182425
+}

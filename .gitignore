@@ -1,0 +1,27 @@
+# Raw & sliced audio datasets
+*.wav
+*.zip
+00_Raw_Zip/
+01_Extracted_Raw_Audio/
+02_Sliced_5s_Samples_WAV/
+04_Extracted_Features_Librosa/
+
+# Heavy model checkpoints (distributed via GitHub Releases)
+*.npz
+*.pt
+*.pth
+*.ckpt
+
+# Python & Jupyter clutter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
